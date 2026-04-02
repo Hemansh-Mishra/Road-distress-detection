@@ -4,9 +4,9 @@ This repository contains a custom-trained YOLOv8 model designed to detect road s
 
 ## 🚀 Features
 
-* ✅ Real-time detection of road distresses using YOLOv8
-* 🧠 Trained on custom-labeled dataset merged from three sources via CVAT
-* 📈 High performance:
+*  Real-time detection of road distresses using YOLOv8
+*  Trained on custom-labeled dataset merged from three sources via CVAT
+*  High performance:
 
   * Precision: 89.43%
   * Recall: 90.01%
